@@ -1,0 +1,11 @@
+{
+    "EMP_APP_CENTRALEMPLOYEES": {
+        "target": {
+            "object": "BTP_V.V_EMPLOYESS",
+            "schema":"BTP_DB_EMPLOYEE"
+
+        }
+    }
+}
+
+

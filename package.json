@@ -1,0 +1,35 @@
+{
+  "name": "btp_emp",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.16.1",
+    "@cap-js/hana": "^3",
+    "@sap/cds": "^10",
+    "@sap/hana-client": "^2.30.27",
+    "@sap/xssec": "^4.16.0",
+    "hdb": "^2.30.1",
+    "passport": "^0.7.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3",
+    "@sap/cds-dk": "^10",
+    "@sap/dev-cap-tools": "^1.31.0"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "cds": {
+    "requires": {
+      "auth": {
+        "kind": "basic",
+        "users": {
+          "admin": {
+            "password": "admin"
+          }
+        }
+      }
+    }
+  },
+  "private": true
+}
